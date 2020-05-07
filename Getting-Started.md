@@ -1,8 +1,3 @@
-Using CourseKata Data
-================
-
-# Getting Started
-
 The easiest way to get up and running with class data from our course is to use our custom R package ‘CourseKataData’ which can be found at <https://github.com/UCLATALL/CourseKataData>. The package will unpack and pre-process the data for you to make it a little more manageable. If you aren’t comfortable with using R, we still recommend that you use
 this package to process the data before continuing with your preferred statistical methods.
 

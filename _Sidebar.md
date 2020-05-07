@@ -1,5 +1,5 @@
 # Table of Contents
-
+## [Home](Home)
 ## Guides
 ### [Quick Start Guide](Quick-Start-Guide)
 ### [Full Guide](Full-Guide)

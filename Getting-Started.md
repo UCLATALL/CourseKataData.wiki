@@ -38,10 +38,3 @@ If you have downloaded multiple data download zip files from CourseKata, don’t
 zip_paths <- c("path/to/first/zip", "path/to/second/zip", "path/to/a/directory")
 process_data(zip_paths)
 ```
-
-## More Detail
-
-The rest of this document is the full README that is included on the
-‘CourseKataData’ repository. In addition to explaining some of the
-other functions in the package, there is a section that explains each of
-the variables in each of the downloaded data files (**Data Structure**).

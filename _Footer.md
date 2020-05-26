@@ -1,0 +1,1 @@
+[CourseKata.org](https://coursekata.org) is a project of the UCLA Psychology Department’s [Teaching and Learning Lab](https://uclatall.com). It is supported in part by a grant from the Chan Zuckerberg Initiative DAF, an advised fund of Silicon Valley Community Foundation.

@@ -8,4 +8,5 @@
 ## Understanding the Data
 ### [Data Structure](Data-Structure)
 ### Code books
-#### (coming soon)
+#### [Version 1.6](Codebook-v1.6)
+#### [Version 1.7](Codebook-v1.7)

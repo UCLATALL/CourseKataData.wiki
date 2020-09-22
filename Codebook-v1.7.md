@@ -1,7 +1,7 @@
 ### What's New in v1.7? 
 
-* Removed 9 embedded stress survey items (three after chapter 4, three after chapter 8, and three after chapter 11) 
-
+* Removed 9 embedded stress survey items from v1.6 (three after chapter 4, three after chapter 8, and three after chapter 11) 
+* Fixed a typo (an extra "[") in one of the survey response options 
 
 # Pre-course Survey 
 

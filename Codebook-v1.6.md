@@ -1,7 +1,5 @@
 # Pre-course Survey 
 
-# Pre-course Survey 
-
 |item_id|lrn_question_reference|variable name |prompt|response options|
 |-------|--------|------|------|-------|
 |presurvey_0719_student_background|016ccb06-5646-40b4-8215-c49ecd8ebbea|student_gpa_pre|What is your gpa at this school?|Below 2.00, 2.00 -2.49, 2.50 - 2.99, 3.00 - 3.49, 3.50 - 4.00|
@@ -46,22 +44,22 @@ presurvey_0719_student_background|49ae5a26-6ea6-4887-8059-105e69da6d12|student_g
 
 |item_id|lrn_question_reference|variable name |prompt|response options|
 |-------|--------|------|------|-------|
-|embedded_0719_expectancy|d9d078e7-44cd-4aaa-96ff-e790bc1fbc4c| expectancy1_emb_ch8|I know i can learn the material in this course.|1 = strongly disagree; 2 = somewhat disagree; 3 = neither agree nor disagree; 4 = somewhat agree; 5 = strongly agree|	
-|embedded_0719_expectancy|eeff667b-c3ff-4817-866b-2a5c09fcbda9|expectancy2_emb_ch8|I believe that i can be successful in this course.|	1 = strongly disagree; 2 = somewhat disagree; 3 = neither agree nor disagree; 4 = somewhat agree; 5 = strongly agree|	
-|embedded_0719_value|144a9719-8da9-4d26-aa9c-ab4cb49a2baf|value1_emb_ch8|What I learn in this course will be useful in the future.|	1 = strongly disagree; 2 = somewhat disagree; 3 = neither agree nor disagree; 4 = somewhat agree; 5 = strongly agree|	
-|embedded_0719_value|df8fb755-7378-4a8c-bb41-8e7aace8328d|value2_emb_ch8|the content of this course is important for me.|1 = strongly disagree	2 = somewhat disagree; 3 = neither agree nor disagree; 4 = somewhat agree; 5 = strongly agree|	
-|embedded_0719_cost|5162890e-c8c1-4657-9ee1-009950e5a86a|cost1_emb_ch8|I'm unable to put in the time needed to do well in this course.| 1 = strongly disagree; 2 = somewhat disagree; 3 = neither agree nor disagree; 4 = somewhat agree; 5 = strongly agree|
-|embedded_0719_cost|0bd71c09-270a-49cd-ae75-87cdd9d7d6bc|cost2_emb_ch8|I have to give up too much to do well in this course.|1 = strongly disagree; 2 = somewhat disagree; 3 = neither agree nor disagree; 4 = somewhat agree; 5 = strongly agree|
-|embedded_0719_cost|48a69902-b209-4c2f-8916-36ac8b7e6707|cost3_emb_ch8|This course is too stressful for me.|1 = strongly disagree; 2 = somewhat disagree; 3 = neither agree nor disagree; 4 = somewhat agree; 5 = strongly agree|	
-|embedded_0719_ch4_stress|9c6c14ea-b594-4ec0-8df0-8cfecfa8b46f|stress1_emb_ch4|how much stress are you experiencing in your life this week?|rating scale|
-|embedded_0719_ch4_stress|e28bb954-7e3a-45c4-90b7-3fd19ef4c5b8|stress2_emb_ch4|how much stress are you experiencing in your statistics class this week?|rating scale|
-|embedded_0719_ch4_stress|9b08238b-4407-4e88-bcf6-09f91851bae6|stress3_emb_ch4|how much has your statistics class contributed to your overall stress this week?|rating scale|
-|embedded_0719_ch8_stress|c9938f13-8fcd-4f1d-bb8e-d26bd32085af|stress1_emb_ch8|how much stress are you experiencing in your life this week?|rating scale|
-|embedded_0719_ch8_stress|682a37fd-c90d-41b2-8467-70824ce39da6|stress2_emb_ch8|how much stress are you experiencing in your statistics class this week?|rating scale|
-|embedded_0719_ch8_stress|7c00bb6c-b69f-4761-a8cc-c57eb65da4bf|stress3_emb_ch8|how much has your statistics class contributed to your overall stress this week?|rating scale|
-|embedded_0719_ch11_stress|83cbbcc2-0a9f-4482-b17f-18d3108e1509|stress1_emb_ch11|how much stress are you experiencing in your life this week?|rating scale|
-|embedded_0719_ch11_stress|3b547c21-7bda-400c-b5b1-b279ec7ce722|stress2_emb_ch11|how much stress are you experiencing in your statistics class this week?|rating scale|
-|embedded_0719_ch11_stress|c8473764-31cc-4ecf-a4a0-c0e02536f81d|stress3_emb_ch11|how much has your statistics class contributed to your overall stress this week?|rating scale|
+|embedded_0719_expectancy|d9d078e7-44cd-4aaa-96ff-e790bc1fbc4c| expectancy1_emb_ch8|I know I can learn the material in this course.|1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree|	
+|embedded_0719_expectancy|eeff667b-c3ff-4817-866b-2a5c09fcbda9|expectancy2_emb_ch8|I believe that I can be successful in this course.|	1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree|	
+|embedded_0719_value|144a9719-8da9-4d26-aa9c-ab4cb49a2baf|value1_emb_ch8|What I learn in this course will be useful in the future.|	1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree|	
+|embedded_0719_value|df8fb755-7378-4a8c-bb41-8e7aace8328d|value2_emb_ch8|The content of this course is important for me.|1 = Strongly disagree	2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree|	
+|embedded_0719_cost|5162890e-c8c1-4657-9ee1-009950e5a86a|cost1_emb_ch8|I'm unable to put in the time needed to do well in this course.| 1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree|
+|embedded_0719_cost|0bd71c09-270a-49cd-ae75-87cdd9d7d6bc|cost2_emb_ch8|I have to give up too much to do well in this course.|1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree|
+|embedded_0719_cost|48a69902-b209-4c2f-8916-36ac8b7e6707|cost3_emb_ch8|This course is too stressful for me.|1 = Strongly disagree; 2 = Somewhat disagree; 3 = Neither agree nor disagree; 4 = Somewhat agree; 5 = Strongly agree|	
+|embedded_0719_ch4_stress|9c6c14ea-b594-4ec0-8df0-8cfecfa8b46f|stress1_emb_ch4|How much stress are you experiencing in your life this week?|rating scale|
+|embedded_0719_ch4_stress|e28bb954-7e3a-45c4-90b7-3fd19ef4c5b8|stress2_emb_ch4|How much stress are you experiencing in your statistics class this week?|rating scale|
+|embedded_0719_ch4_stress|9b08238b-4407-4e88-bcf6-09f91851bae6|stress3_emb_ch4|How much has your statistics class contributed to your overall stress this week?|rating scale|
+|embedded_0719_ch8_stress|c9938f13-8fcd-4f1d-bb8e-d26bd32085af|stress1_emb_ch8|How much stress are you experiencing in your life this week?|rating scale|
+|embedded_0719_ch8_stress|682a37fd-c90d-41b2-8467-70824ce39da6|stress2_emb_ch8|How much stress are you experiencing in your statistics class this week?|rating scale|
+|embedded_0719_ch8_stress|7c00bb6c-b69f-4761-a8cc-c57eb65da4bf|stress3_emb_ch8|How much has your statistics class contributed to your overall stress this week?|rating scale|
+|embedded_0719_ch11_stress|83cbbcc2-0a9f-4482-b17f-18d3108e1509|stress1_emb_ch11|How much stress are you experiencing in your life this week?|rating scale|
+|embedded_0719_ch11_stress|3b547c21-7bda-400c-b5b1-b279ec7ce722|stress2_emb_ch11|How much stress are you experiencing in your statistics class this week?|rating scale|
+|embedded_0719_ch11_stress|c8473764-31cc-4ecf-a4a0-c0e02536f81d|stress3_emb_ch11|How much has your statistics class contributed to your overall stress this week?|rating scale|
 
 # Post-course Survey 
 

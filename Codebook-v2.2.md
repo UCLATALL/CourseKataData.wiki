@@ -5,6 +5,14 @@
 
 # Pre-course Survey 
 
+## Survey information 
+
+|chapter|page|lrn_activity_reference|
+|-------|--------|------|
+|Getting Started (Don't Skip This Part)|Student Survey (REQUIRED)|Pre_Survey_0121|
+
+## Survey items 
+
 |item_id|lrn_question_reference|construct|variable name|prompt|response options|source/citation|
 |-------|--------|------|------|-------|-------|-------|
 |Pre_Expectancy|6db9ff7b-1c4b-4063-801d-796cb5836604|course expectancy|exp1_1|I am confident I can learn the material in this course|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree|Kosovich, J. J., Hulleman, C. S., Barron, K. E., & Getty, S. (2015). A practical measure of student motivation: Establishing validity evidence for the expectancy-value-cost scale in middle school. The Journal of Early Adolescence, 35(5-6), 790-816.|

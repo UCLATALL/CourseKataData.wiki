@@ -1,6 +1,7 @@
-### What's New in v1.8? 
+### What's New in v2.2? 
 
-* Added a new item to the pre-course survey (age)
+* Complete redesign of pre-, mid-, and post- course surveys 
+* Addition of embedded "pulse checks" at the beginning of each chapter
 
 # Pre-course Survey 
 
@@ -14,7 +15,7 @@
 |Pre_Values2|31270a3a-2f6f-4ee9-b3f9-7aecb2614255|intrinsic value|iv1_1|I think this class will be interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree|Gaspard, H., Häfner, I., Parrisius, C., Trautwein, U., & Nagengast, B. (2017). Assessing task values in five subjects during secondary school: Measurement structure and mean level differences across grade level, gender, and academic subject. Contemporary Educational Psychology, 48, 67-84.|
 |Pre_Values2|87a2547a-30c3-4548-abfa-7eac083909ad|intrinsic value|iv2_1|I will like this class.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree|Gaspard, H., Häfner, I., Parrisius, C., Trautwein, U., & Nagengast, B. (2017). Assessing task values in five subjects during secondary school: Measurement structure and mean level differences across grade level, gender, and academic subject. Contemporary Educational Psychology, 48, 67-84.|
 |Pre_Values2|9d7d4874-f57f-4a22-87b5-b432a6f687d2|attainment value: personal importance|pi1_1|This class is important to me personally.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree|Gaspard, H., Dicke, A.-L., Flunger, B., Schreier, B., Häfner, I., Trautwein, U., & Nagengast, B. (2014). More value through greater differentiation: Gender differences in value beliefs about math. Journal of Educational Psychology, Advance online publication. doi: 10.1037/edu0000003|
-|Pre_Values2||attainment value: importance of achievement|ia1_1|Performing well in this class is important to me.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree|Gaspard, H., Dicke, A.-L., Flunger, B., Schreier, B., Häfner, I., Trautwein, U., & Nagengast, B. (2014). More value through greater differentiation: Gender differences in value beliefs about math. Journal of Educational Psychology, Advance online publication. doi: 10.1037/edu0000003|
+|Pre_Values2|f1107a55-34fb-4ae4-a146-2d30c9392b0f|attainment value: importance of achievement|ia1_1|Performing well in this class is important to me.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree|Gaspard, H., Dicke, A.-L., Flunger, B., Schreier, B., Häfner, I., Trautwein, U., & Nagengast, B. (2014). More value through greater differentiation: Gender differences in value beliefs about math. Journal of Educational Psychology, Advance online publication. doi: 10.1037/edu0000003|
 |Pre_Concerns|e256a67e-2e68-4cae-9205-3de732d351a8|math anxiety|anx_m_1|In general, I tend to feel very anxious about mathematics.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
 |Pre_Concerns|26aa47e4-9ea5-4d22-993a-6be36353c356|course concerns|con_course|When I think about this course, I'm concerned that... (If you have no concerns you may simply write "none").|Open ended|Gal, I., Ginsburg, L., & Schau, C. (1997). Monitoring attitudes and beliefs in statistics education. Gal, I. & Garfield, J. B. (editors). The Assessment Challenge in Statistics Education. IOS
 Press. Pages 37-51.|

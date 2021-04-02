@@ -4,11 +4,13 @@
 * Addition of "pulse checks" at the beginning of each chapter
 
 # Navigation 
+
 [[Pre-survey|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/_edit#pre-course-survey]]
+
 [[Mid-survey 1|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/_edit#mid-course-survey-1]]
-[[Mid-survey 2| ]]
-[[Post-survey| ]]
-[[Pulse checks| ]]
+
+[[Mid-survey 2|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/_edit#mid-course-survey-2]]
+
 
 
 

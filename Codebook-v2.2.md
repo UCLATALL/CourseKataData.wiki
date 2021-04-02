@@ -5,11 +5,11 @@
 
 # Navigation 
 
-[[Pre-survey|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/_edit#pre-course-survey]]
+[[Pre-survey|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/#pre-course-survey]]
 
-[[Mid-survey 1|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/_edit#mid-course-survey-1]]
+[[Mid-survey 1|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/#mid-course-survey-1]]
 
-[[Mid-survey 2|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/_edit#mid-course-survey-2]]
+[[Mid-survey 2|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/#mid-course-survey-2]]
 
 
 

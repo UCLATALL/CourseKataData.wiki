@@ -152,3 +152,42 @@
 |Mid2_Mindset||math mindset|ms2_3|My math ability is something about me that I can't change very much. (reverse code)|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree|Dweck, C. S. (2000). Self-theories: Their role in motivation, personality, and development. Psychology Press.|
 |Mid2_Confidence||confidence in R|conf_1|How confident are you in your R skills?|Not at all confident, Only a little confident, Somewhat confident, Mostly confident, Completely confident||
 
+
+
+# Post-course Survey 
+
+## Survey information 
+
+|chapter|page|lrn_activity_reference|
+|-------|--------|------|
+|Finishing Up (Don't Skip This Part!)|End of Course Survey (REQUIRED)|Post_Survey_0121|
+
+## Survey items 
+
+|<div style="width:200px">item_id</div>|<div style="width:400px">lrn_question_reference</div>|<div style="width:400px">construct</div>|variable name|<div style="width:290px">prompt</div>|response options|source/citation|
+|-------|--------|------|------|-------|-------|-------|
+
+
+# Pulse Checks 
+
+## Pulse Check information 
+
+|chapter|page|lrn_activity_reference|
+|-------|--------|------|
+|Chapter 2- Understanding Data|2.0 Starting with a Bunch of Numbers|Pulse2|
+|Chapter 3- Examining Distributions|3.0 The Concept of Distribution|Pulse3|
+|Chapter 4- Explaining Variation|4.0 Welcome to Explaining Variation|Pulse4|
+|Chapter 5- A Simple Model|5.0 What is a Model, and Why Would We Want One?|Pulse5|
+|Chapter 6- Quantifying Error|6.0 Quantifying Total Error Around a Model|Pulse6|
+|Chapter 7- Adding an Explanatory Variable to the Model|7.0 Explaining Variation|Pulse7|
+|Chapter 8- Models with a Quantitative Explanatory Variable|8.0 Groups versus Quantitative Explanatory Variables|Pulse8|
+|Chapter 9- Distributions of Estimates|9.0 The Concept of Variation in Estimates|Pulse9|
+|Chapter 10- Confidence Intervals and Their Uses|10.0 Confidence Intervals: Estimating the Error in an Estimate|Pulse10|
+|Chapter 11- Model Comparison with the F Ratio|11.0 The Tipping Experiment Revisited|Pulse11|
+|Chapter 12- What You Have Learned|12.0 What You Have Learned About Exploring Variation|Pulse12|
+
+
+## Survey items 
+
+|<div style="width:200px">item_id</div>|<div style="width:400px">lrn_question_reference</div>|<div style="width:400px">construct</div>|variable name|<div style="width:290px">prompt</div>|response options|source/citation|
+|-------|--------|------|------|-------|-------|-------|

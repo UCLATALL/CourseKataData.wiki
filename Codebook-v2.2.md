@@ -13,6 +13,8 @@
 
 [[Post-survey|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/#post-course-survey]]
 
+[[Pulse Checks|https://github.com/UCLATALL/CourseKataData/wiki/Codebook-v2.2/#pulse-checks]]
+
 
 
 # Pre-course Survey 
@@ -210,12 +212,6 @@
 
 
 
-
-
-
-
-
-
 # Pulse Checks 
 
 ## Pulse Check information 
@@ -239,3 +235,57 @@
 
 |<div style="width:200px">item_id</div>|<div style="width:400px">lrn_question_reference</div>|<div style="width:400px">construct</div>|variable name|<div style="width:290px">prompt</div>|response options|source/citation|
 |-------|--------|------|------|-------|-------|-------|
+|Pulse2|32c4d4b6-c33a-4837-a227-ba3b3f2c8431|expectancy|exp_pulse2|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse2|20a10bd5-57f6-4318-9943-04260a14c636|general utility value|uv_pulse2|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse2|da414f53-f0aa-422b-90d5-e097df35d96a|intrinsic value|iv_pulse2|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse2|acae364f-5b63-40f6-8d81-67bc5da2e891|course cost|cost_pulse2|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse3|29edddf5-ebc0-4bcf-adba-330f9cf309ca|expectancy|exp_pulse3|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse3|e5bbb0fb-7066-4734-8f41-0ce93f5b298e|general utility value|uv_pulse3|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse3|4d3fa90f-95b7-412a-8fd9-67c8db5790d0|intrinsic value|iv_pulse3|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse3|e69494ff-0fa3-4602-8f67-4fe65b980e71|course cost|cost_pulse3|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse4|707aa355-64fe-4044-bcb3-542a30cbb966|expectancy|exp_pulse4|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse4|c2cc391d-a35a-4b76-86ca-54359ebfee7d|general utility value|uv_pulse4|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse4|f50c18c1-bc64-4409-b17d-e4c931e0267c|intrinsic value|iv_pulse4|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse4|b4f966fb-8f5b-4e17-a11b-81998fd5dddc|course cost|cost_pulse4|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse5|082f4120-4302-481d-9d0d-e33ba3c4fc63|expectancy|exp_pulse5|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse5|882a9f34-39c8-489c-9244-642f5c4e6ed2|general utility value|uv_pulse5|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse5|dcf66282-ba52-4916-81fa-2881fab0bf8c|intrinsic value|iv_pulse5|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse5|c5f04fae-8ffa-4e3e-a0e5-ddbdc13a428e|course cost|cost_pulse5|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse6|823dc61d-19a9-4b34-b279-831bb1c8b173|expectancy|exp_pulse6|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse6|e2b67631-0e67-48ee-a281-ddb6b5fab745|general utility value|uv_pulse6|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse6|d9ceeed2-acf5-4335-8023-1debd01dacd7|intrinsic value|iv_pulse6|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse6|91e62a7a-9f69-4073-9154-c5fa5eafa334|course cost|cost_pulse6|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse7|9b51a01e-d395-455c-b2ec-da960b558fd8|expectancy|exp_pulse7|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse7|f6a69d6a-ce8f-49fd-ad92-24c16673b91b|general utility value|uv_pulse7|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse7|b841ee7b-93a6-449b-8bc7-4b7ee6dd3c07|intrinsic value|iv_pulse7|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse7|3382c707-994b-4749-8bb6-e7686c38a4ba|course cost|cost_pulse7|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse8|e8d7cea2-5be0-414b-a554-58e1cbb93d84|expectancy|exp_pulse8|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse8|64de798f-a23a-4987-adab-9e6b6d6037d6|general utility value|uv_pulse8|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse8|aae0cd2e-83c1-416f-aa3f-0a68f2008ec8|intrinsic value|iv_pulse8|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse8|9914c39b-7e05-42e8-9f48-b12753ef4183|course cost|cost_pulse8|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse9|7361f3f0-3077-400f-bd48-d19496b02566|expectancy|exp_pulse9|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse9|573ac054-e7d8-4f33-bbfc-7990a6c368ef|general utility value|uv_pulse9|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse9|43f01bbf-c60d-4314-8d82-1d94dbff5f51|intrinsic value|iv_pulse9|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse9|5871d1da-cbca-4aa7-9cb5-e57be066c6c9|course cost|cost_pulse9|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse10|5b614cb9-5d51-4287-af44-2fcb0fb4e493|expectancy|exp_pulse10|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse10|8e6d42cf-6966-4d72-9cc2-e68cab752ef9|general utility value|uv_pulse10|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse10|8bd30aff-7050-424e-8fb7-c0f6619adcd7|intrinsic value|iv_pulse10|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse10|9e51b655-530c-434c-b0e0-46ba42597fa2|course cost|cost_pulse10|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse11|83415629-d508-4867-a37c-d5315b6a0c88|expectancy|exp_pulse11|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse11|2cb5d404-bd99-49bf-b7c4-2c39cb4e0b63|general utility value|uv_pulse11|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse11|c1733454-e77b-4318-94b1-dc54bafb236d|intrinsic value|iv_pulse11|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse11|c3aacb51-f4d2-45a0-a79a-f190d05fb4b8|course cost|cost_pulse11|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse12|9af3159a-93e8-4517-869a-c36eb9e4826f|expectancy|exp_pulse12|I am confident in what I have learned so far in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse12|65742716-ad89-46a3-b20c-3ae2924538f9|general utility value|uv_pulse12|I think what I have learned so far in this course is useful.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse12|ddcadbb2-528c-423d-858c-bbcdfc72873e|intrinsic value|iv_pulse12|I think this class is interesting.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+|Pulse12|5609cf56-c18e-480a-a9d1-d1aacc451115|course cost|cost_pulse12|I am unable to put in the time needed to do well in this course.|Strongly disagree, Disagree, Slightly disagree, Slightly agree, Agree, Strongly agree||
+
+
+
+
+
+
+
+
+
+

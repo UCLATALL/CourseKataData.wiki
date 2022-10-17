@@ -46,7 +46,7 @@ The response data is organized into a table with a variable number of columns (d
 |                **course\_name** | the GitHub repository for the course                                                                   |
 |                     **release** | the GitHub branch for the course                                                                       |
 |                 **student\_id** | a unique identifier for each student on CourseKata                                                     |
-|                    **item\_id** | a unique identifier for this particular question                                                       |
+|                    **item\_id** | a unique identifier for this particular question (the values are arbitrary --- treat them as random identifiers) |
 |                  **item\_type** | whether this is a *learnosity* or *datacamp* item                                                      |
 |                     **chapter** | the chapter that the item appears in                                                                   |
 |                        **page** | the page that the item appears on                                                                      |
@@ -112,7 +112,7 @@ Items are organized in a table where each row represents all of the data for a p
 | ---------------------------: | :-------------------------------------------------------------------------------------------------------- |
 |          **institution\_id** | a unique identifier for the institution the class was taken at                                            |
 |                **class\_id** | a unique identifier for this particular class                                                             |
-|                 **item\_id** | a unique identifier for this particular question                                                          |
+|                 **item\_id** | a unique identifier for this particular question (the values are arbitrary --- treat them as random identifiers) |
 |               **item\_type** | whether this is a **learnosity** or **datacamp** item                                                     |
 |                  **chapter** | the chapter that the item appears in                                                                      |
 |                     **page** | the page that the item appears on                                                                         |
@@ -141,6 +141,6 @@ The tags table is organized at the item-tag level where each tag for each item h
 
 |        Column | Description                                                                                  |
 | ------------: | :------------------------------------------------------------------------------------------- |
-|  **item\_id** | a unique identifier for this particular question                                             |
+|  **item\_id** | a unique identifier for this particular question (the values are arbitrary --- treat them as random identifiers) |
 |       **tag** | the tag given to this item                                                                   |
 | **tag\_type** | the hierarchical parent tag for this tag (e.g. “Chapter” holds all of the chapter name tags) |
